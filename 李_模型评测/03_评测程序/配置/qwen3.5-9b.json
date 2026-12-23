@@ -1,0 +1,17 @@
+{
+  "id": "qwen3.5-9b",
+  "name": "Qwen3.5-9B",
+  "task": "task1",
+  "task1_group": "qwen3.5",
+  "parameters_b": 9,
+  "provider": "ollama",
+  "model_name": "qwen3.5:9b-q4_K_M",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "enabled": true,
+  "temperature": 0,
+  "max_tokens": 64,
+  "concurrency": 1,
+  "extra_body": {
+    "reasoning_effort": "none"
+  }
+}

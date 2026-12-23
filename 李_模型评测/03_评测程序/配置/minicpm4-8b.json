@@ -1,0 +1,15 @@
+{
+  "id": "minicpm4-8b",
+  "name": "MiniCPM4-8B",
+  "task": "task1",
+  "task1_group": "open_local",
+  "parameters_b": 8,
+  "provider": "ollama",
+  "model_name": "hf.co/openbmb/MiniCPM4-8B-GGUF:Q4_K_M",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "enabled": true,
+  "temperature": 0,
+  "max_tokens": 64,
+  "concurrency": 1,
+  "thinking_default": "disabled"
+}

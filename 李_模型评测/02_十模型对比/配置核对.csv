@@ -1,0 +1,11 @@
+﻿模型,提示词,评分版本,温度,生成上限,Seed,并发,思考模式,硬件变更记录数
+qwen3.5-27b,mixed-v1,mixed-v1,0.0,256,42,1,disabled,2
+qwen3.5-9b,mixed-v1,mixed-v1,0,64,42,1,disabled,0
+internlm3-8b-instruct,mixed-v1,mixed-v1,0,128,42,8,disabled,0
+glm-4-9b-0414,mixed-v1,mixed-v1,0,128,42,8,disabled,0
+minicpm4-8b,mixed-v1,mixed-v1,0,64,42,1,disabled,0
+qwen3.5-4b,mixed-v1,mixed-v1,0,64,42,1,disabled,0
+yi-1.5-9b-chat,mixed-v1,mixed-v1,0,128,42,8,disabled,0
+qwen3.5-2b,mixed-v1,mixed-v1,0,64,42,1,disabled,0
+qwen3.5-0.8b,mixed-v1,mixed-v1,0,64,42,1,disabled,0
+granite3.3-8b,granite-chat-json-v1,mixed-v1,0,256,null,1,default-no-control,0

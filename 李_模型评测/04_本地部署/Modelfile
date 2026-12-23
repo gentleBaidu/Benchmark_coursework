@@ -1,0 +1,1 @@
+FROM ./cache/MiniCPM4-8B-Q4_K_M.gguf
