@@ -1,0 +1,7249 @@
+[
+  {
+    "id": "t_83f412ffc3b17efb3b10cfc8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_33dfc29a05f22d12ac435715",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_f1485c903206d802701cd3f9",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "B",
+      "D"
+    ]
+  },
+  {
+    "id": "t_e414c2f7cd372ff4cdfd771c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_767b9595acf67efde4395cdf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_ce1a0b6fb2dfe827f9c038a9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_5c5047640663e2a6242b1624",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_e5fd291943e0f1de30d9d468",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_2438c67aba7da430167c69a0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_bf92a367fbe0c7e05651f5fe",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_9c415abe353552635eb82f37",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_4c4bd7f60dbc0e506e008c94",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_7e89e267b9f59041f2309850",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_70907791028c9d356ba34d4b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_173ec75ba572ad7a1d74b226",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_1f3b02af6c54513d3358ad75",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_58281ec79c5ff8e65899b268",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_40cad1a6e053d44d8eb2159c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_0eac87d3458f22f6c62b7f94",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_855bdcfd56adac91409a2842",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_c8247a04718f215b854c0823",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ceca4ef4ba76af19a7e28833",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_2e44d83a332487084445c09a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_fdfdf3a20f412b28d72d813d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_a83dacbfa63f475af9bfef93",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_644084e66289b9e6122d5d1f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_13465ca1bad21f9612a4fae0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_1b102a711133c52107ebf498",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_8ef8a5247a040b7c14f7d6ff",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_503face8a2d46d355f647a67",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_ed1c6e018e87ce206ea8a69f",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "90°或50°"
+    ],
+    "accepted_per_blank": [
+      [
+        "90°或50°"
+      ]
+    ]
+  },
+  {
+    "id": "t_94aa87da8c4dbd14102b15fa",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_61803ead4f7b80a100da8a8a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_291270ac9335f72afba84832",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_0375f3abcafe375bf3ae0a94",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_3d1d2529d41660a622a05c04",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_46fa3a555afa66befe7139da",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "18"
+    ],
+    "accepted_per_blank": [
+      [
+        "18"
+      ]
+    ]
+  },
+  {
+    "id": "t_d953d737cf4468ed79a67bf7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_9031ebd73def5ed6b34593a5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_9083d1fc7cb5280a4155bc87",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_d24200725277986fa883a770",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_476099abda385ee2c854abc7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_e50cdf257d13356babeb729e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_440f4a7079cc9fdd90d287b9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_cf53317f9dff01aeaf8e349a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_229bcb6c2898d42638e1b9d7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_2862a045676e6e88c36bb24b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7b8fd8e68688d68844ffbcc6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_191397d098345c26278b455d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_45b2ab90e4187c0447e87e47",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_7e41e1eacfdaac51ea3c015d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b54df1f8e676c6b712a5ebed",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_ea13444694f31b9f72556f00",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_5c621cb0ec7508811accd122",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_a183147ea3318ec2d41a9edd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_fd8da92b65e8322a064f08fb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_e9acb2fe89437626344813fd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_727500972750d70dab9f22b1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_07f12941523b6d5b400d985d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_5eb3a8ea331df22b7f4431fc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_cd8a575b3f58d9f256f525fb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_f6c95a1652a07927e75c9bf7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_5b3e5aff688343ddafbde75b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b85f6bef43f0bc0a4aa800db",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7226c618ee1a4629f3a65941",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_2daa6188bcdc5b2b8e13eeb1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_bb1ca3f44c84eeec0387095e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_5f797f0b098ec06adf8a1fa4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_a87ff10b13a395df9664cd25",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_e233782b5310ce57e377bc73",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_fb9a22cedfcb7207c32c48c6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_071138001b62681c38365093",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_56071f65f7a8509db46e5936",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_395113438715cd286b9b9e65",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_6261110a0546dfe2fc618af4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7a2bf921c73789e0807957aa",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_6277f33794edb476b4dd7bd1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_d44dcd0e4c38e93de4ebd6b5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_0d6ccd53aff3ac3d90d1c199",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_548833211689db86019c3591",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_f8bb71afdf9aa6afb2e4e233",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7b4783a115ae0587c764360a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_f6edf3b778fa4a134d8f79f9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7899111a89d2f00e3dbd3f77",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_9fc2a56c81a4d3c879684bc5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_8c755b4f27fd249499eb2156",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b69382005c215ca0a2be5046",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_fab517e0d78a1eef53957f09",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_b7e05f37447951a5b5b151e1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_2ec7b342b23c96f3c4cf7cea",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_90b89c01d13f0b0c0966d279",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_e9c126a4ed42a66242e69002",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_25c247beb77acc18bf6bfd23",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_6388db1ef4d60d3ada5054c2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_3e4f65ffd655837285caa3a4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_4758ab23e90702d0cd2f1d1b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_11800594e4a31274d26da513",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_0c5b4284ea6ac08b2205e652",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_5a3faebeaf6aa5bba2c9b7eb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_340ba178183b2529c4fe5810",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ddad7fc9a6d07e11dfdd221d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_f318ed9fd7e4e41727c537a4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_7b0b8cb6d0279b4859b12368",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_600af766df8d18ebd376cece",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_350a5a283cea97ac7329eaca",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_6a5d5dd898aa70d8dff92e3d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_c52078e1e5f11c3274ec71b1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_24acc4dd8135dfdc659676d7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_3b7d57f4d070eac63b2130a3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_7643f07578ec73f5bea779c3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_c06ee851195b824025503362",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_d1b84ddb0c2fc957580ad95c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_9c80e6f8a4d689f509b80725",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_8c79bf7e7b2d05c3cb2025f5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_933a507061f504343db01174",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_7408c8630807e62531637b38",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_e3d2a55a7354606ffc979433",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_8bfad277afc52112b95c7e8d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_b4412a840d261ea6df855c4a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ebfa70804f752c795c55fffe",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_f8ba228b72e4ab1d3a27ae3f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_bd329be6239234d8d370fb4a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_b095e0f2ecab2cb8b06b8726",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_8a1d5e70a4eda13e52b8cce3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_80e29a89620c5500a15e284c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_cc4b89f6e5789c5dcf040ee4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_ab28f9eb5996b4d0067d0b61",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_bb9ba18bc4e8d437c9ff75b9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_9a77ff0196cf4dc711733f5d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_bf2fa2134f22df8997900c97",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "A",
+      "C"
+    ]
+  },
+  {
+    "id": "t_acca13c19cef908f46fac5db",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "2(a+1)(a-1)"
+    ],
+    "accepted_per_blank": [
+      [
+        "2(a+1)(a-1)"
+      ]
+    ]
+  },
+  {
+    "id": "t_d0c374bb1406892656b2ae5c",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "m(m-3)"
+    ],
+    "accepted_per_blank": [
+      [
+        "m(m-3)"
+      ]
+    ]
+  },
+  {
+    "id": "t_63ecbf850e3d2b2fed7935fb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_1a7eef1ada0758fa1e13de67",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_1125d9c370c1da27370aeb3a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_3cdfaba1d159ea16209bb213",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_91cf102eb76a21d2778a6f3e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_183f967aa2efc0112c0a5f1e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_acd0edeccbe1e1403e034d75",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_3f17cccb51e2ebfafcfb9cc5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_e8f9652d0f1fc2e9dbbda0df",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_f5df22e91e48de142a089347",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_adc39993c7d4ba2580da0a7a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_017fd47206630ebc2da8fbb8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_eb360451dbc5c02544d196cb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_cd277ef58b2604da0ab09b65",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_4a5bd3c2fca8ed214683ea56",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "-4"
+    ],
+    "accepted_per_blank": [
+      [
+        "-4"
+      ]
+    ]
+  },
+  {
+    "id": "t_8488db1d4faa81861a4fadfc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_aaead1d2911caa0df841c456",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "3"
+    ],
+    "accepted_per_blank": [
+      [
+        "3"
+      ]
+    ]
+  },
+  {
+    "id": "t_d5a19f3ebb84ebc50fc3c8a9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_d1b2c8d297ab23723e5244c6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_5576eebe894c3bc547b46639",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_aac4f47f3b5647f080f47c15",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_36f83933167212079c127bf5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_08433ef3b9d3501a40785d84",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_68e1e7304956ece9298e82a4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_4dfb43f57e9a835ecaf15830",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_f3237586a880b5462503e503",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_f360e921b3fcefc47c485d6b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_daf4d19af4c4137c94e88543",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_6919f4b56e77a8c7e1519f53",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_9346f8ce07b8af1804a19391",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_30f080b08cf67714f6f0cd22",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_c5f38e5175657d077550cbcf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_0a7643ae9f8b8d4ddf77950c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_23e6b7e58a6f848f06916c76",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_2860678d063b6a597d887679",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_105c36603f2efc29253e0bf7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_8994603ef8e8d1ff7366cac9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_8438c2dcdbdeee7d3b1988fd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_d364b233c8e76ccd99867643",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_e9b7504a95bcd7527bb55a7b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_c0bbf27546b880cf5197fa26",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_9f4f652768b3626ac9e87bb2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_6d452f8c989032ad1b8fe37f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_3d64b3476120db6b28671ace",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_20ef330c7a9f8ae1af98129e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_ae2f781849099ec647a878dd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_ab10e0e29eecac310c9c5f6a",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "((π)/(8)，(3π)/(4))∪((9π)/(8)，+∞)"
+    ],
+    "accepted_per_blank": [
+      [
+        "((π)/(8)，(3π)/(4))∪((9π)/(8)，+∞)"
+      ]
+    ]
+  },
+  {
+    "id": "t_8e5b22c4e7a1de7b41f707f3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_4730a572b811af99d3e1e2c5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_cc5d114331f938ef4f85afd4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_287addd8c4590980544bf53d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_adbebb8a5bb2e2e88c507e49",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_6c233f86152c06d59b785890",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_f470ff1a7699abbeb9adb077",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_8d270779439302df1ff5b160",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_4fe8cc7181a1a3c2433668be",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_397ba0e47fa1087a56114f02",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_f2395c0bf30b9c09cba747fd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_a36affae07ef49f7c6e72080",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "3"
+    ],
+    "accepted_per_blank": [
+      [
+        "3"
+      ]
+    ]
+  },
+  {
+    "id": "t_605b2b5cdfcd3563cedc880d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_6b178634523bfbe301cb7881",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_36cba8896518280f0aa31783",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_e37388df1f2376ddab28beae",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_aaf335aa5b834aab36eb1167",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_381d8c71f05c76d6ccd3f375",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_2de079d3b4e01c55ace2cc35",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "xy(x-9)"
+    ],
+    "accepted_per_blank": [
+      [
+        "xy(x-9)"
+      ]
+    ]
+  },
+  {
+    "id": "t_1b98dd2d28d462dc225130fb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_93134100a6af56d92551793c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_ebf47575017d4a5573671144",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_28fcdfc8094f96db5c45b161",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_32b6800e94652a2d142a5cdf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_e50868635433273137b17f78",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_91de035f99c65c0bf52c61d9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_32760e5b7fe3bc951999b697",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_88c71fa80c1935f39cfab68c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_67ba53fb47bf3b8699122ca5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_297dc45f6b1d980e84f59c55",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_72206fb9b649466727df751e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_f7888da8aa3e8d0dfe2418c5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ca83c241d810dffa5f4831a9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_be2f608f9b9fefb253fe9369",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_b94c059c82762dd1676e24e9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_5048fba814c5278a1e048240",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_215ca3f75290732908329f2b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_ab3270641c2cfd440fcc4a45",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_d443ad091240568258a4ef0e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_1ae5058b3fd559b9835c44c8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_158c66ddfaa024f635014e51",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_c684fffa46c54a824d7feffa",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b1ea56f85b3aaf33a59b9aef",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "-4"
+    ],
+    "accepted_per_blank": [
+      [
+        "-4"
+      ]
+    ]
+  },
+  {
+    "id": "t_06218ef4c9bb550d15d291b6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7bc1213c6b4e5309689b9c53",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "x ≠ 2"
+    ],
+    "accepted_per_blank": [
+      [
+        "x ≠ 2"
+      ]
+    ]
+  },
+  {
+    "id": "t_7123a8280e2c32e389c61108",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_ea61521de8e62b734f778d66",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_59a77e1e1a57979bb145586d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_7d38f143f17a2e11e3faad6c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_f7e88f2acd4714ace0340e97",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_3763a8a842d2a7ba25549a25",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_743d33ea63ef860c90118c41",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_71af4b991e6c577538219fc2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_b12f4b8cc5a5733fc34cce82",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_48828daf3468476b9b99ab06",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_4ec5151d883ad6f4b19187f6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_b65f73070516164cff278eab",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_d24791d2eea80a3182832e8b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_7436f754bad2fa2e2fcde792",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_dba4ea98985636241829f497",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_ccde54147e45f403c30d4e7d",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "x ≠ 23"
+    ],
+    "accepted_per_blank": [
+      [
+        "x ≠ 23"
+      ]
+    ]
+  },
+  {
+    "id": "t_754057a6d9eb634cfd0306f5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_32ae675a6de68db218ad0d9a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_6343a7d9aec5d7971d4fdc1e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_d7c60ba02db3604d8e08f5b9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_7ab52327750b2c64b5590793",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_0b594374025403fb28ed208e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_b7e785d93670efdda02941cd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_7da39beddb8b3e96d5ea640f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_10523364759e6007e9baca5e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_1f1e061dce10ad97f215e906",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_f22cdeeafee8842b24af9a9b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_d41ca3c9159c468fa2bb2d51",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_607e3cc2c46d3d61241c74e6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_a2855edd8a4beb67d5012220",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_333f3c2c9286f0c1a53af673",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_dca53e20099998b17d41a211",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_86ea6dda5a997a22008d18f2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_32a887c1440b54ef807037af",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_bee9acd45db1a7980ca1d5e0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_e11b676878e9f10d7f7093a4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b565373db344f3903826bebb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_8734bd0e98e494fe5227b121",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_05c595c200c9552bc78df198",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_5e336b8d00abe091751510d2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_19ed23225e91402cfebc48ab",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_b35008ff19092c82c8caf654",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_61ce2c448b971c6ec2957951",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_56f916fa6ae37416e949be7f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_2a3b89bf3f0ba1c22ddd99d0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_5cf2de5046381654821fde38",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_d49c610ce04d116fa35c5584",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_27afdac7c894a1895e1b93da",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_0ba4c6c0c3f4330eeafeaa7b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_a82cdf751cb6f78af48d14a2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_ff4ef9bfcc0ac842a00d5ff3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_f515372702035f9325eb8ebe",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_5e93953ec48e15cfc45e8c11",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_3cbcce86bbbe03e1d5a5d39c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_e620f39c0fe069a0e26d4aed",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_b8aa48015055ebb8bd478350",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "t_cff77acbd7878e8e92dde09e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_8e565d9742a110248aa4c748",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_fb4d0df954926eeda8c36ec8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_5a676092034195d745223925",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_c8faeeffd5995183685b653c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_99c49c644a3d65d38fa475cf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7ffa3e4d7693228661981d92",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7d89e25d71c6d025357e3317",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_ea7a81949300fb7cd081c124",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_0c834e51152225d8787ccd7a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_b767a1558d4596698488cd50",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b88c092b375a3338d0d6cc41",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_1059cf1c22acc099cc89e9cb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_175a292b69dd0baf339dfde8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_7928c40b98d3d50ade942876",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_db37a68c86a713a26156e9fd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_365a8e4cefa686df177d3880",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_d818ad164f7f9de9a9e99abe",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_c8eb79844dd1bab98d723efb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_a3b174329166593e63a7a40e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_dfaeb8bc82c56ad29ce44b5c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_08ad86f5b6c09d43b86ee539",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_2113171149aeea17e5818f2b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_54d6bf475a47d2d16b47abe1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_6790c7c1e54223a6aa09da4f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_5f2214077f5094c10270b449",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_d04c3cae898eb10668fbd658",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_91b2755a33dc5b6b0edd92d1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_828c0760ba22321d7f774a56",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_bbda26f1dd2eb72db7cc4dd3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_de5333b4f6283bff3ed1a387",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_da248e97ebc1a23647d513f1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_0fd56caa62ac2ad1c69d4b29",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_497bc73e69d2505c05b4cce2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_f78af38dff077ab1546737ff",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_a4d6f645ad9a9fdc1574c0d9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_ff80242bfdc0e28e14a01fb5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_cafa0ab23c8a72fd93a2966f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_4f7d27a5ed550d4765c9b34e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_c7132edcc40e4046d76cc6dc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_c39b2caf3b085cbc8a731770",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_26a42cddf712a5cd4b7996ac",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_3e2c0abfe7ed606ceda21cc8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_4f29abef3a797623edc6a520",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_d7a5ae7cceaeb21b4624c4ec",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_015b84aa93dcd727a6acf0ce",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_4315b20f36cfc58094d1c200",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_d62d552ec947e4b8ea2e3dd9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_41bfebf04d32e2e52e5a117d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_5870cd177bc96006e9b4f547",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_3d9f4072526eed3f494f47ba",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_baf1bdddd718a5471b2df9b7",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "1/6"
+    ],
+    "accepted_per_blank": [
+      [
+        "1/6"
+      ]
+    ]
+  },
+  {
+    "id": "t_961846577803297e278a1218",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_d4873d5f5028f2d51da7c08e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_d72c555579edd111b1b2c797",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_077a76a2a181bc42e92630c6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_f0915b87b1799517a51949fb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_45a2b439e2cdef93d3ce2c37",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_c73663de5b2789a605ec1c1f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_0b33bbbb27f8268367225b8e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_3374d1b0e819090c2af17fb6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_fb41d158b56b366646b3c308",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_c6aa1a0ada970b996f7f85bd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b49ba556ea206ffda9a611a9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_09b05232b9da2132b66f1891",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_53e9c265dadbf330ff6e9b79",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_d93f8f4d94adc2d0c4e3e5fc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_8913a6b408c4ab988c07342c",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "25"
+    ],
+    "accepted_per_blank": [
+      [
+        "25"
+      ]
+    ]
+  },
+  {
+    "id": "t_c4d25a6b0cb03a2b68cab2a6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_4b7eda8cb51b28a0145dc6e0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_4de6b73a44ead1b8c1087c88",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ad33e9c6dd85b4926f93a052",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_e651b5d60689edb70ad5a702",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_61cae2c5f0ad7ef1355a3c85",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "A",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "t_a5697e2d941496afcff237d2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_6cebf6398865d487ca954379",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_8a35951adabd5d26b6612995",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_11803fb5087d5eb3af45cc6b",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "3"
+    ],
+    "accepted_per_blank": [
+      [
+        "3"
+      ]
+    ]
+  },
+  {
+    "id": "t_200a73e4fe41585ef1897bda",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_8a888366c44abd1c1b2973da",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "t_a80497a0f0f80dac607cb3f6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_9973eeac7a05a887df372228",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_75adf9284cf4aabbf72a3865",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_aeb41e4c6b74224af461f03e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_70f558f5ef8a13e0c49b4664",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_16c4c8805e7190ca9e304362",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_7cb232209e80ea0e6cd48187",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_82e88b363b1866837325a1e4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_94c7722c77ae255213d48851",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_2a8cfe8fbeba678b0b2f04f2",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "(x+3)(x-3)"
+    ],
+    "accepted_per_blank": [
+      [
+        "(x+3)(x-3)"
+      ]
+    ]
+  },
+  {
+    "id": "t_784daec44862a7684dddcda7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_687c834dc6b0df3aa64851f7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_5b558e60e4927850018384fd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_b56e73fbeedb8e08e9235bb5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_011a48ebdb69a644c061edd0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_0e3ad8b69134ceb1f9467eb3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_9a1e11f909f62285a40eb705",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_009c78c5bb30ffa51ca800b2",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "-x²+1（答案不唯一）"
+    ],
+    "accepted_per_blank": [
+      [
+        "-x²+1（答案不唯一）"
+      ]
+    ]
+  },
+  {
+    "id": "t_95d7a9cac95805314d94e54b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_9d6bf46bc8bf297cda3d705a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_7a66c572c097b57f03809d2c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_87019a1013e70d0d2d661537",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_da2c51a63ea7ec8e3948c499",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_1b82d74e17ceef5fdaea3ce6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_8cd04234f6a6da38f136fd6b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_87b4c07b4dfa81635b4d2a2c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_2ea42772508acebd99aabc79",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_1fb588bb69f4598f8687376c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_0507e697ccb5fded0d83ec75",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_61cb53e6db33706996c75074",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_20910a89b4f44a8cf98486b4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_85407ae675d739c414b16aa3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_6c11d37fbe56d2740dc44f4d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_e67fb3db200424a622c43685",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_676db6c8178e997f823a0a98",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "x=3"
+    ],
+    "accepted_per_blank": [
+      [
+        "x=3"
+      ]
+    ]
+  },
+  {
+    "id": "t_68c10f4fdc5ba9c39547b878",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_e7bd19602e0a65b0c8858f5f",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "3"
+    ],
+    "accepted_per_blank": [
+      [
+        "3"
+      ]
+    ]
+  },
+  {
+    "id": "t_12ee60acebed78aff0deb152",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_4a695e2900c85ec8519dfc24",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_287f9c7b931296dbab47de1d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_829479fbec403deaa2c5c057",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_17040e4ac9d684636f08895e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_136b0eef5c54645c7eae167c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_1a7169aee9a1943ae6352ef7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_2fbddce1b69aec9b0c54727b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_8a6bcbe0d4e69f2ce6d2a862",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ecab230280657dec41cf889c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_094cf002d58c1c3f278991bc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_da71d7275d8b2967c5a193c2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_9685a68a5b8c20175beb4629",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_03b6adaede5757e341d3a20a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_597e090d9eebf32dd3c01283",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "9"
+    ],
+    "accepted_per_blank": [
+      [
+        "9"
+      ]
+    ]
+  },
+  {
+    "id": "t_2e577098102e6713c22071ee",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ee41364ee4d3d4563c53761b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_6ce0d0fbfa1e4de4f3b51196",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_667498bf35edd362ea015b40",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b887075ab0cf970a59163d26",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_359bd91a7706f069e4608eb5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_02cbfb3671ac73bb33d722f4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_8d05f4a3e33e1d57a789fb28",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_eb1d65517b0867feb2530f39",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_2f5583019b26888c6648a6aa",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_4a39f23becec16ff2dc23161",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_bccccb084310fc4f26a1df4c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7a279175b6268536dd448888",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_fabd03af2b8778d4e2ea9566",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "833"
+    ],
+    "accepted_per_blank": [
+      [
+        "833"
+      ]
+    ]
+  },
+  {
+    "id": "t_6291eecab8f1d27a4d019122",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_713c014756562b3df0f286e9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_559569721a6752c0d60b3dea",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_275d335197087c9ca545b2af",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_22ecb5012fef88f08e8bf1f6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_01430738763781bd35648d77",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_2003118bfb8e041d418dc88c",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "100"
+    ],
+    "accepted_per_blank": [
+      [
+        "100"
+      ]
+    ]
+  },
+  {
+    "id": "t_31bc91cc968cc486c3a48432",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_590463847f75744ab65f0787",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_5cea726b06f51e513e2474e5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_e825621e5628dcb36eedc501",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_1ef1a25a02d88a35d208af5e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_70e6d9375915535c282dc8fc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_450eba8e9eeea67eb448435b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_e361a72535c3032c2ef7b6ba",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_318afbeac6be454cad7e8079",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_0eb49cab02d4b92aaff185bf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_5f6d4c55a08da3dccad50cf8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_cc809fd46975083180d95c64",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_6fe442d6a64fef839e02868d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_6d0594d78ba23d5ad2115c47",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_9cd4506690bc058671bef50b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_09f5622ccdda5ff3a54422ae",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_ab92e204dc61702e73b877c4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_f24bdb7f8a7ba1c47340917d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_6bed36130ecd8a0d7fb57e4d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_64eb62c0704a4a2c6b8c7d76",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_144d988042e9700be2d1228f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_906cf1d49c06b5187230f854",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_c449bfc5b798f4f6a01ec41f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_53b593dba76357eb9ccf8a79",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_a9c76470a0c64c8eca5ce868",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_45ac3a8f32609cb20973638b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_67eb9aea50c7b0fe758cd8fd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_7c25a7b1e89e8133994b3508",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_0c690cbdab444473b23d503b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_fd15aeb0c01f17b66a33c772",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_ab451f8c77cbbbafef5f8913",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_68baf9159a869b0b930d88a5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_6ff5ea81f3bc219b73f5b014",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_c22557718542b8536453aa4c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_c318bff94f7a07d9f478ac18",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_62f3e954acbb06c1b17db00c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_677e5ef456fed9b046a5760f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_e12faf592dcc211f040fe8a8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_2f7d12c36e11e25dab6c0835",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_e0eddb17ed60b688db1b32d8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_2d3672dab77592f67dea57e1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_557446f1d9d3c9871ad0710f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_7106befd856efa1ba553da4e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_857e141e05b4952035eb4d9a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_1658e0d7a208bfe67ac5a98b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_14bc0b2fce2dea231fb92968",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_2dfc2a677a4836046ababe99",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_3c3e21b27ae34a5f883a0929",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_67e74ef80dfecbc45fb819d5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_a09db37c99f576daef2e5b90",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_665dbf5988e79e6d8f4a9cb7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_575c5ed672df309b94ea0b29",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_e0ddda7478c87f006ff41ee7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_5bb6bad21f360c947d82677f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_6ff5e01bea23761c8fb9754d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ff92d7bf7082c9f131854358",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_391216c04aec8bde8eeb0ae5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_163896231a36260cd1e9257b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_6fc1d9956239c63ec30e79ef",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_2fc532bd58bdeaf35040e5b0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_aae7de06a9671dfbab4ab98f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_872393f604df7354ea94dfc7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_e3124650b298187639fe9aeb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_f39537bbb5b51b5e832d82ef",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_aa08cd337c236c11edf3e87a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_7d5d6fcfc799a8875c083388",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_112d9da8b1cf465f5372c8e0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_5b101f99ab51dbf663969ac1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_3b5f99eb69ee38c9641580cc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_286aade623696e883a97c965",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_b0bd5f901ab4f2b51e1c5b85",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_bb955af223b42b7c111329f4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_137d682401ae1ed39d95bde8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_90b0262c1f99812741c04f64",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_342f9b7570be3afd2e81a1c4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_c7db6d4fd4ba4698cc78e5cc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_4e6c7dfaab95a0c7528f8fcb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_bde94eddf32d59bddc9ff5cd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ebe8847af542fdfc42394dc5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_18e8588943e334790de1cf99",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_847c969f1704bdc2c1e34a6d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_22135730aeaab13fe83d5a05",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_fdfe8cd11356f25af0aecdfb",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "(-5, -1)"
+    ],
+    "accepted_per_blank": [
+      [
+        "(-5, -1)"
+      ]
+    ]
+  },
+  {
+    "id": "t_c9d0e9d330e190a724d8f3c8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_30b4691678cfd2642311002c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_38b107047e221c9590a99beb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_13b01b69d7ba404e68b1c3b0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_d0d9a0cd4dea75c0026e0cc3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_0f31df7fe9175135544697e3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_38020ae3aada53d8d0a08173",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_d13ddd87846f383f6a16d431",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_e66c6486e6e72e666b3b7a25",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_ec04739222670126064c0778",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_68c98f1e238255e2431383d4",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "A",
+      "D"
+    ]
+  },
+  {
+    "id": "t_a97d9307d3c7bea09744d508",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_be970adcfb77ff16e923d3b3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_850dbd00424976f928bfdf04",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_95d2457e2cec181f735a92dc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_8114c516437b236a79dbd6ff",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_7b6bb990f028e23c354d5e7d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_8a4461a29aba4b3b68680863",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_840bd35777c1fbbe72bf9ebf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_fc2fb316c6fa4aa5d57e3d1d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_67cc6abfd4ea7eb255e79c26",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_9253c09d74f9e64d98e3f134",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_942bd76052eacd18e3d18ebe",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_00dabd26d62282d9aeb3f062",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_3fcd6be74c630f35a9bd61c8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_872832547290bc4faaa70e1f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_131ac4d52ab8ac52a1b33f88",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_fa05b60686e3c806b1d6e965",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_62092ed35f3c2852158ff36a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_3f5446006824fffdf1138ab5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_69fb29fc9b7ee1b679883a99",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_0138aeee5adaf0a974a48644",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_2e63cf91a47dc74aa2dcff14",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_4b830154f677fb87c0861050",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_471142d8df4026a71c950092",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_5016680031bd34ef612f51de",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_da4bf21eb0832a092674558f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_2a48410e79978208205793c8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_7f7327d3649e8718f60aa113",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_127c95163511d0ff30e43d70",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_af7cf6d1a02b1f8df64bdb6b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_c2dfc9178d72d3af13ad213b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_97e9064bbf879e26375544c3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_04e6241d82e6d94b0706b11d",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "200"
+    ],
+    "accepted_per_blank": [
+      [
+        "200"
+      ]
+    ]
+  },
+  {
+    "id": "t_9ee924b917517c019a1dc446",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_4fca89922b5c55ac31be3d43",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_22d7039a48e109cf5b91176d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_72775a268f8158f9e188628d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_5b8cee1bca35248142cf8555",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_cca1bcd6617b462672fed3fb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_5bab770bb6500f01fe521105",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_fcaa973e64e2c34f522f2f3a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_86b77a6d3a654f2fceea42eb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_bfd52366ba17219e15ac62da",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_99c90c347ff8538692fc7dbb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_f7df42cd96b55ee95c2f9eea",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_7be2415d2ea46e0617449bba",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_47a03368a5bb37871cbd7553",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_b8fd95a2af6795d7c1e06caf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_965e02453262aebde6f76018",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_369940438908c366d9834cb9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_0bf7928b8bed64812d1723cc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_6461c9f6b4a7bb913827a2f2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_a0361f613c04287cc351f480",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_df08bec683ab8405ef7b4fdf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_48a6e714335af635a32a108e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_d98754c4d91b63064dfa6e5b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_1a72c8fcfab9207bebffc254",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_6e64d8bba6fa90b526a71508",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_a9195750f680e56aadb87602",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_2cb9d8e3b1faa8ff96b815b8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_cf01aca74c96e0deba483787",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_699236a14d572941e06ae44c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_8660e0cb557c3340792a01a3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_ced01ad14864f75e16060aa6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_24b86b9c4ef455dc80a70bfd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_f9e3b5eac45b10d2574d7d55",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_bf765e1e19e8c07267a8fbe4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_9703ce2aa2c8561e31467cd2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_fc7c9361baa6740dd2af33c5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_c08b70e77c5ace8c0ed601a0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_e00766660bc5a5a08b1f66f3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ba42f486bbbdcee054be30af",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_a7e91b28e25fac6f80fd87fe",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_4fe6e4b61ac220bab7e19af4",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "A",
+      "C"
+    ]
+  },
+  {
+    "id": "t_a4a3bd6b9b745eb16673d33a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_fee76a23f1f969a3f869e2a8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_f60acb70515d65631518bf86",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_2e34b3e34f83df651291537f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_2078718c5956a2f46c32856f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_826a7e6229b34a5a54be5fbd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_0a26901c7a19218ef7f3c9c3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_bb3dbf4809dc575f58f80055",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_a8b6b830d438eeecd4ed285f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_ffaf50fc091322f9ce66a333",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_7c8114777c0d624512364b70",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_2f768ff7af51606a60c7f7db",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_429ac8be9e9bda1532331402",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_898326c13094d48dcc0886b3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b72aad43bebaf773b9d2694e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_542c8544f924e19d0e55e349",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_5229b5922dc85cdc7892eba1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_1495093939124205b9ef5f67",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_ff06b8e87c2ddb8805c20c7d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_bd4aa17b13e99d7ae6a7b3fc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_ec9a2e2bd3b19379a0b64032",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_5d572c794d06b24cc20cd115",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "4"
+    ],
+    "accepted_per_blank": [
+      [
+        "4"
+      ]
+    ]
+  },
+  {
+    "id": "t_e70f6f61c9e52efc4f69c852",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_af36f3f6a0add3b5295fb563",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_73618cf11d1e98edb45323ca",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_77ffa937bc722b1ca55a12e9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_0cf67dcb22997ce471fff2eb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_50ed2f038aa0413cb301b66b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_c3789422d6e46cb6d4bcd160",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_41f47fe2f5bb1632318b3cb9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_282ec7384a081c852a3e622d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_a5975648d271b8429d0f0989",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7851470081d7e8e8a9024d1c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_e498e19c51800f5ce46f070a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_493a2063e8a7ccab87d8e5db",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_11435b4ca36265380a5d9e7b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_4d19c75c5475429a44a4e633",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "<"
+    ],
+    "accepted_per_blank": [
+      [
+        "<"
+      ]
+    ]
+  },
+  {
+    "id": "t_11bee5cee42baa6dfdf62489",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_c2e6fede8f59accbcbf0f14d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_6951702c7aa3f5a7c9dca538",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_c4db727f11313df0de4fe58d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_b85d474a3ed6feaae28c76ac",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_9565442f589ef541b13226c5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_bf087a4f872aacc033d7d612",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_d2ee8e3c35d3221e8b312571",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_6c2aed50a86d7de9554eaa4e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_902856ad458c31d246250744",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_5c6b0c26136f4d6bd3c51b0e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_d3e5704601ce5b65559b37d7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_8cf972996a6dabd2e9ce9cc9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_87165db6a0aea28628d49c48",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_6696f06c842fc2c96e4b8d64",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_907afdb6c31a0ae643823737",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_467306742b0b14c706dfbeba",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_81fd7f2421dcc56b67c3fc72",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_e17fd712ddf7e41afc9b654b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_a252614ec49730fbe3c214e6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_d15a8d83146eec92e9aa5dd2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_1e8a926bbfe83035016ad3cb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_77604177ccee1a8b55df6423",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_45b8d731878ce7a08cab231c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_082b9a763282fb3598ce8079",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_5b0198934478be6ed1ecabe7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_ab62d8fd097f4df44877ad5c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ca3e909a220c44349227b35f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_81157a7488ce876a66972f80",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_7b853a0518f4eadb419c3b0f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_c34bf26596d6174d72677eeb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_8afc6dde4b178f8bb2948085",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_bd5b707ad36b5eb8f9dc85d7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_30c3405bba66e63602128957",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_8e5349e20e166c55fa39d0e3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_1ecce2810c9a168a56e430e3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_f42dddb10463677e42984ea5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_ef77e99f9ce45803526c78af",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_b826e72f19bad058faeca15d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_e67177100cbb8d9c946ef0d9",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "(a+3)(a-3)"
+    ],
+    "accepted_per_blank": [
+      [
+        "(a+3)(a-3)"
+      ]
+    ]
+  },
+  {
+    "id": "t_91164bc89df88748af8c851d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_cdb135f17e30252eb572025a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b013137b4fc667526d73a353",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_6f18cb09c9355a4c8e701d70",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_55b070a61168d6ed21039e7a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_93b2de0c6d1b0aef2d3f00db",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_168717df2b2ebd1df4cf950c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_94d53142d8981aaaffc9e380",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_82f490d797f89ff23df27c79",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_a39fb5104b754ff99c09ed58",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ebad71d4357913e84a3a0971",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b8252fa1e7556690a77fabdf",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "1/(x+3)"
+    ],
+    "accepted_per_blank": [
+      [
+        "1/(x+3)"
+      ]
+    ]
+  },
+  {
+    "id": "t_e507f47e612747bd2da56e10",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_dd5a09db675dbe8f9e5e4a30",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "B",
+      "D"
+    ]
+  },
+  {
+    "id": "t_0516d57841f982a1eee30da4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_8c55f2155abc1441c67a3461",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_1297a04cc8ffdebd24f0dfe1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_59b1bd1131efddd38e8cb8fe",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_a4802627268b0552eceb7cad",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_cec734dbfe0dca719f3bbcab",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_a41668ab46c336438af6a78e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_473befa350fb542928bca4ab",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_98b102296d2b85b140ea3686",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_24cbab46e063f335796a9293",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_4d03ef0d06cbfb7b9e463a1e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_5b9dbb2adb6bcc315aa4ecdf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_df9503c1294cc26b04dca331",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_70a4bb7a9975adfa81c4a204",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b38356f995f2a04fca0ed5e6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_6301b398b4e3073c61c9bcf0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_85cbc500bd85a1b27d792fd1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_0f81e72f7d782b9352a1eb5c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7fe42aaa990bed21aa63e018",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_e93c6745c9f96177f86215ce",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "(2)/(3)​​​​​​​"
+    ],
+    "accepted_per_blank": [
+      [
+        "(2)/(3)​​​​​​​"
+      ]
+    ]
+  },
+  {
+    "id": "t_d1cdaa7ef04483f62ed9209b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_7363cb1559635a67da157af1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_235dcae2b31544b6626f547f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_9580035713dd1536d1327432",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_0acf0fc088ad556cb636447a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_1acb78e2256805864b6dcff8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_60bacef420f285eb631f075e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_d529123dec837060a4541d46",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_1f8512f42d970534bf3953cf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_4da15ac62d953462702f17d1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_3e5000b6e2300b5e54aa22b2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_3e776c801346d1a12996b77d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_f7579bc315210a291b9f15f1",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "x(x+7)(x-7)"
+    ],
+    "accepted_per_blank": [
+      [
+        "x(x+7)(x-7)"
+      ]
+    ]
+  },
+  {
+    "id": "t_561537669078228fac722f6f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_0d1d62b7f5ef01b0f1c8ce81",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_7a10e017287ac4cbd560108b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_d18705cd8f9b05fff09e8dde",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_c4645c1c58fbdb39bf77e937",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "8.0"
+    ],
+    "accepted_per_blank": [
+      [
+        "8.0"
+      ]
+    ]
+  },
+  {
+    "id": "t_14bfb07388693b8c8a74e843",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_df9598f454600474a6cacd36",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_11bf3c68fea30f95a936991b",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "135"
+    ],
+    "accepted_per_blank": [
+      [
+        "135"
+      ]
+    ]
+  },
+  {
+    "id": "t_da711a80f84198853b0bf83b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_158c75704be46a5bd991ddfd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_580540a2480c64a9a51be374",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_81b37c5724a30dab641f172c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_90349bc0b192083f2a05d9d8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_87e470e5e3dcf99b14c83fe0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_878fb354b35ab888aed18178",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_9cc54278c657aa3064e517d9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_bdc7bbff0831f2de96c89e0a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ace825203b63fe7cf04c6907",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_9d26a17c3d22b4b4670945f8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_d880d8fd35e293a3629275c5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_a2e96c24c017f792abadc6a8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_5075b1a0d88ff803f6529b8b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_270a9ce6fb6531318b5e2cdc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_5c04983ee3f809e79723fea3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_3263cf0a9506088ed509b7d3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ef995497e0bffc4959617659",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_32d5a8cfa73bc75bf5609d92",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_76e60f1dcf5c80f7dcaf183f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_173edd8fae7249293ff8ff1f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_50402b91f407d3155beeec0a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_71ca1979fcc1d08db985b239",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_4fbb4de3e8716ec6b406eb1a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_ded0937b4156f3cc8ba72f29",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_2adafb0e2a237147f07d6dea",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_16b9e4096f93ce88b81c9560",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_fe8a3737a80be1a4fe1b5185",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_f44f605050b886f6ea3a76ec",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_3552d96320bd0f4bf092b812",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_8db330a65712027492b73774",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_60b95a0dc5161cb0713f5e52",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_4cd1595250c51211d6db625f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_66c9407820a4628e5b151172",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_c1d98600703cd2476b51d8db",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_2853ae12d498a3c72dbb6213",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_577b2f3ef78e9f242ceac4d6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_04ff48e23388adc6b47a78c9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_9dfbee0db163a43b4887940a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_c3a55dc329299e1f724be2bd",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "0"
+    ],
+    "accepted_per_blank": [
+      [
+        "0"
+      ]
+    ]
+  },
+  {
+    "id": "t_2876af3e0f90e3cdbe2a9c54",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_b17d86213bb46388cf24c488",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_e990a6a9d46c532196020ebd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_10b55f08f945af5bca4a8ec4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_6311fc72b922486de90a36e8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_4ec04b4c883930a53efd9675",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_39bf8ee37ea952f5a3d9e30a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_0869bd907eb0bdf4d4215319",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_c80a702d047f91953a3a9f3c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_aca3878bc2ceeeca10f02c6f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_5f193036639e92e72dbfbdaa",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_d82d293e5cd919ddece8c69e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_0c1ad49b2b03b7752cc18698",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_c8947d404703fb1ea3b0c830",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_f7d933d6564bec4cf166dd3b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_b80289e83bb8388be8b0c03d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_05e85b18596b310c371da1f9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_979a6eef0f0810702691b05c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_c274d756df2673d16a0332ce",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "1/4"
+    ],
+    "accepted_per_blank": [
+      [
+        "1/4"
+      ]
+    ]
+  },
+  {
+    "id": "t_d14cb80422e7ad43a7884dc3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_5b48e879005c908565ba350e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_7fe1aeb68e4cbffa8bf19fc0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_30521abaef4d604f3d264437",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_8d80998fac04b762553f727e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_2c86bf2de8d3630246dcf583",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_db7ec17d015ae04208848d2a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_9786ffe6fa69960c3a872397",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_f0c55c211fc663e10724a657",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_f238229c3fa294ef2fc05e54",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7eb689e2adfc9169523e3848",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_9c2abf8820bd66d83cfadf9f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_9555efd80e6d0cdd85b9a088",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_6fd3e8f4eeffa4bfa14b0d1e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_6ba4cc04d513df246e1fb2a7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_55d1e5b16bab45c02e69fdf7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_267ffde2f98719a587cf6784",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_97e5f81b3ef75c61b0e50c30",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_c6a857725459ec6289e91a64",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_274dd0995aa62b08007d8015",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "A",
+      "C"
+    ]
+  },
+  {
+    "id": "t_2ce360501a71ddbcdea4d9fb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_dd70b40e8e49ff46536122b9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_1928b856b50f7d4d69192de0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_ba33e65c0a56ad8f4e734cf9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_a30a70bab5b08f84b9fb95dc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_9774460c686ee3ac81b4c839",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_10edfc5135ab43b4428ec451",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_765cb11f63a19c198189e8e2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_be8bd84aed329bc941894575",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_7762150b6f328ed6fe931957",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_dbcafe121d765acdca4af1a4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_dd45de2e972ea059e53a19a2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_f04248595375060416322cca",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_3185ced43ceefa070ed80251",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_0c1a2f1764d1fbcf74a1312f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_f5a6ebf770773fbc890dd704",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_588da33258a4b01cb6c013ae",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_cd2ced42a79db3bf2d8f6580",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_f4f0c325415a274c13ccc0af",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_99b2b8b9a5c79c237f5b9020",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_4b9d166626edb94d77e14f09",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_0b55ceecb964ef3a07b1a2be",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_8647644280a7681bb3720582",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_704ac20cffaf55f6db2d1cfd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_777bebc0557128e725f8329c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_fa7af258b2df2cc7c775e069",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_5017040d45d009f03b6f78de",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_954e5d8876f36349ce73a1c6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_45480a722163930da90fb434",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_1244f1377874a62490939a7e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_d503d1ea6277e7f65d7daf52",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_87eda06be2ff24d34ebeabe2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_25cbaef357c68dcd4a7d4ef6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_5289e8900dca70e8b761bff1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_1f59b36c4f12fd6470094630",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_04400ebe5882f8ad3ebbad61",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_12d1e42c2db1b49c5697877a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_f3b3afe9c62fdcb143aa82f0",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_45e5dd670ceb660a90bd54a4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_57770628d22935237881784e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_109d8139957c6b5cf817ca57",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_71e0ae9abc6c408299c528d8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_394151c4604c7b2df45fdb94",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_96b67505a07ed978ea3e7f79",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_1a67888ad687230c32e5367e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_d68f3da1d75a12b1d2de066b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_a4c851a43ddb4fa11ccdb411",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_c4d408594085e3eee45b2aad",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_dd3bd255e4c043842b376f63",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_dbdb488c322669381d286727",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_a9273bdf2951cd17ec424979",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_75e50951d1b8182836e1e527",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_43563b57705e21de79dbfb43",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_9cca9ba50e96c3b124f24ca3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_6728591cafa1adc193113a5b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_0d6b7328182fcf3df467a97a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_fd570d6f17fdef167afe18c9",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "1"
+    ],
+    "accepted_per_blank": [
+      [
+        "1"
+      ]
+    ]
+  },
+  {
+    "id": "t_0298528108a77c28caa1e23c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_bf7c70cea0dbabe7dd4e85ab",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_ff25d2928f31cbf712f2c38e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_6c05d80803683ed56d7edd55",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_ab754fc4ddd10bcfb128793d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_d24f58be1d04e7ad8d5cb3ce",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      ">"
+    ],
+    "accepted_per_blank": [
+      [
+        ">"
+      ]
+    ]
+  },
+  {
+    "id": "t_6c3b1900fbfa5d950295f72f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_6b8b37c806972e14307381af",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_66d3222bb5a286f06cb022b3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_f99c0ca25834339075829301",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_86ae9baa4223b5a7ce2bcbab",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_7ae9613acc4bfc7bbd52db96",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_9126c8aeab24fac0b987900d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_6941e7501f9e902ccad309cb",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_275168c1ef14e39da028dc9c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_b5ac4b91b182bf0a439cf1d4",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "2"
+    ],
+    "accepted_per_blank": [
+      [
+        "2"
+      ]
+    ]
+  },
+  {
+    "id": "t_b511841f05b81972ddd1aabd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_3275f7feb5af3df818b61b41",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_bcd4321d297a0c6b0abef7ec",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_862e25e8075832d481d32a21",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_976e4b185d93fd33e9607fc6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_452803b30852318cb1a97c8b",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "(n+10)(n-10)"
+    ],
+    "accepted_per_blank": [
+      [
+        "(n+10)(n-10)"
+      ]
+    ]
+  },
+  {
+    "id": "t_b94ad0fd1a6e3f536638a8dc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_f58c10687737928164bd34b8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_3335c60658a6830736c40fa5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_a9aded84c2350c1c9504257f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_53c896f11b4e6a53e2be115e",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "2"
+    ],
+    "accepted_per_blank": [
+      [
+        "2"
+      ]
+    ]
+  },
+  {
+    "id": "t_9ea40d210e21ce08c3b172d8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_7544dbaecc41c0c302a238b2",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_7564a927bcdee8ff1feaefd9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_9e3603e5c042104d020d0fdf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_ec6ae8048b524e61472424b3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_01ec2b417ab614d7c0134b3f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_e92ed506eb5c4688eb9d31fd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_3cc88e71a38b263317fa9922",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_481ea3905ea550e655101c92",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_60ce803b59b5145f8307d6ac",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_cf410f8c99087530edc2e6dd",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_3538af748bae5098684b3f4b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_6a060c13a4b5f7e1d0efc293",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_30995752f72e0e67c66cf92c",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "1.1×10¹²"
+    ],
+    "accepted_per_blank": [
+      [
+        "1.1×10¹²"
+      ]
+    ]
+  },
+  {
+    "id": "t_0f565cba3ddfae7ecd24c9a4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_fca9ec08f6df5dda3ee27471",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "A",
+      "D"
+    ]
+  },
+  {
+    "id": "t_67f0b6cc04354cb0e91ec9a3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_d472abd5757a45cb093924d3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_53d7f7f36fb58ca5ef460816",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_a17d4bc9888ff6c48608c194",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_efab4c07c00e1745ab452c9e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_d1701cf6deb2ef0627130929",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_e1caf7d437fa15a5cc0587a2",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "a(a-7)"
+    ],
+    "accepted_per_blank": [
+      [
+        "a(a-7)"
+      ]
+    ]
+  },
+  {
+    "id": "t_c8bc5b6d3d3d6ef42d743d05",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_57730682b46b9f89502426b1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_197b91b14fc60b6734d76139",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_57d88cfbd2a897a26ebb94a3",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_5ef5f63cad5ba500e8a4a632",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_a683f2a05ac1e644e38c5917",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_cd37eae7e5757f604ac81ce4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_9b5fdee6bfcdba1d67fbe739",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_755dadab0d397f3ab883daa7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_b2ea178ab0e5aef8c5cc8ed9",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "A",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "t_230499d044da71a381e88a3a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_cbde353361c36d409fe69b60",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_263505620154951f94de55ab",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_bf7e3908213f73fc91a997de",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_f8a6de8171bed9acb47cf7f7",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "A",
+      "C"
+    ]
+  },
+  {
+    "id": "t_6f60ee884b4374ad617a5197",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_c8df44880fe6fe5a5ebbd02c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_2ac1bde2cc165a974f43a216",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_2c63cc4f4002ddde02967b85",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_5c97174fc7d3799c837c8df7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_8cd81adb4fc2346c2a8dc1f6",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_39ba0da1559e9e2bce8f8431",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "13"
+    ],
+    "accepted_per_blank": [
+      [
+        "13"
+      ]
+    ]
+  },
+  {
+    "id": "t_fdbfe5387e66999de64620c9",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_5072d43ab6907f6dff840bac",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_623358ab65b21875f529a10f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_eba47f65f3c8727e11c68dde",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_35037f8c7100903a0ca40499",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "8"
+    ],
+    "accepted_per_blank": [
+      [
+        "8"
+      ]
+    ]
+  },
+  {
+    "id": "t_257a5f31355edaacd5d3f258",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_6e500838630b33f7c3ac67e1",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_734050351a257d34bf766535",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_9a1a7eb03f6f5b849050594e",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "a > 9"
+    ],
+    "accepted_per_blank": [
+      [
+        "a > 9"
+      ]
+    ]
+  },
+  {
+    "id": "t_0a0a5e17f7eb15a2215c7984",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_5938f2d26d3b5d667e594a5a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_8d386d1032960b9fb0a58303",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "0.618"
+    ],
+    "accepted_per_blank": [
+      [
+        "0.618"
+      ]
+    ]
+  },
+  {
+    "id": "t_ec9b8773340d03c918f9b98f",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_4a88df717b2d8d61cafd40bf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_65417461851c13a4bd269856",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_6a3f7071eda983e657319be7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_e058479856354fb77fa5b9de",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_968ee3042c0eff39a27535e4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_7883898fc9174751aa26439a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_c238aab0d0471a8f1ac56c05",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_b8c7905a09e47fbff8367d86",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_8a7650fcee4b67005d0f1454",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_be74fe268952ba13eda904d7",
+    "question_type": "fill_blank",
+    "canonical_prediction": [
+      "18"
+    ],
+    "accepted_per_blank": [
+      [
+        "18"
+      ]
+    ]
+  },
+  {
+    "id": "t_18fd4aafa9731fa028efbf66",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_0809b3ded7e8a79887763511",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_c2e3fe45fd3a2da9f01b87a8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_442d99f4080047721ae0702d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_c81d35e0c7fe38d793b764a7",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_f81bf7cc3d5697be9789e3bc",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_e3d3c16d6bdf0222e4e5e049",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_a814cdfd17f3bda75bbf9e5b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_cc5b5ab53ac1d34b26cc17c4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_094c3f76f9cd845161d380d8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_782f9046cd266ed6f699e307",
+    "question_type": "multiple_choice",
+    "canonical_prediction": [
+      "A",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "t_d5fae642f9f0a631bafd054b",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_66d06f8b62de8da0a7d29e61",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_086b4c1ffb876c796ca505ab",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_b973ee68d78a6e0be06ec48c",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_221a60ee8ce3a8c0c3d024d4",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_fb9f155a3c5f8932c8597dac",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_7b028e59b648e464d6649912",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_22d7b8c943b5d08b805af661",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_78294093e4da6e65c43351e5",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_6e7c4c8866ca92c3f06c8881",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_9b601a30e148d161387c4a97",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_82928921ad5ef8d449fb0d25",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_d6ba64b3809488efa31d9f73",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ba6f6c72223cd59c00da6411",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_60fba76a29390aac329c69a8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  },
+  {
+    "id": "t_7db30c78c2e8b6fb0d301426",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_f4349c6bafea94626357785a",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_51ecf8ab3d3ab3944b2f67c8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_0d6253279b9f2fe5b3744b29",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_d4b995448102d9e7f9c6cdbf",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "D"
+    ]
+  },
+  {
+    "id": "t_dfe85e86a0fce4dc596bb363",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_ff92eeb1af09e95a21e0aa0e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "B"
+    ]
+  },
+  {
+    "id": "t_d5872d870c7f349b4cc212e8",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_28367279849f0823bb35dd9e",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "A"
+    ]
+  },
+  {
+    "id": "t_f5174f4012b82ac042ccd39d",
+    "question_type": "single_choice",
+    "canonical_prediction": [
+      "C"
+    ]
+  }
+]

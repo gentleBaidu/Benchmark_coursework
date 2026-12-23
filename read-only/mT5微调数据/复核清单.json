@@ -1,0 +1,57 @@
+[
+  {
+    "split": "train",
+    "id": "t_16939f6f5c731bdc4691b032",
+    "reason": "椭圆题第二空原标为 74，按题面复算为 7/4，需核对原卷。",
+    "question_type": "fill_blank",
+    "question": "已知 P 是椭圆 C： x²/9+y²/5=1 上一点，点 A(-2,0)，B(2,0)，若 |PA| =2 |PB|，过点 A 作 PB 的垂线，垂足为 H，则 |AH| =______，点 H 到 y 轴的距离为______.",
+    "original_answers": [
+      "√(15)",
+      "74"
+    ]
+  },
+  {
+    "split": "test",
+    "id": "t_627c6b65e2e4ea0a3cfa7755",
+    "reason": "梯形题第一空原标为 23，按题面复算为 2/3，需核对原卷。",
+    "question_type": "fill_blank",
+    "question": "已知梯形 ABCD 面积为 6√3， ⃗(AB) =3 ⃗(DC)， (⃗(DA))/(|⃗(DA)|) · (⃗(DC))/(|⃗(DC)|) =-1/2，E 为 DC 上靠近点 C 的四等分点，G 为线段 BE 上一点，且满足 ⃗(AG) =1/2 ⃗(AB) +λ ⃗(AD) (λ∈R)，则 λ=______． |AG| 的最小值为______．",
+    "original_answers": [
+      "23",
+      "3√(2)"
+    ]
+  },
+  {
+    "split": "test",
+    "id": "t_f09d02867610d01877fcae12",
+    "reason": "数列题第二空以孤立的 ^ 开头，指数和分数结构损坏。",
+    "question_type": "fill_blank",
+    "question": "已知数列 {aₙ} 的通项公式为 aₙ = (-1)ⁿ ·n,Sₙ 为其前 n 项和，bₙ =2^(|aₙ|) .则 S₉₈₅=______，b₁+b₃+b₅+ … +b_(2n+1) =______.",
+    "original_answers": [
+      "-493",
+      "^22n+3-23"
+    ]
+  },
+  {
+    "split": "test",
+    "id": "t_b65275bc254dc25e5948838d",
+    "reason": "正弦值写成 2√(5)5，按题面应为 2√5/5，需核对原卷。",
+    "question_type": "fill_blank",
+    "question": "在 △ABC 中，a+c=2√5，且 tanB=2，则 sinB=______； △ABC 面积的最大值为______．",
+    "original_answers": [
+      "2√(5)5",
+      "√(5)"
+    ]
+  },
+  {
+    "split": "test",
+    "id": "t_8263aad5e49e95c5ead1d7b3",
+    "reason": "三角形面积原标为 (33)/(4)，按题面复算为 3√3/4，需核对原卷。",
+    "question_type": "fill_blank",
+    "question": "△ABC 的内角A，B，C的对边分别为a，b，c，已知 ∠B=60^(@)，sinA=3sinC，b=√7，则 c=______，△ABC 的面积为______．",
+    "original_answers": [
+      "1<br>",
+      "(33)/(4)"
+    ]
+  }
+]
