@@ -1,0 +1,106 @@
+[
+  {
+    "id": "mock",
+    "name": "Mock（联调用）",
+    "provider": "local",
+    "enabled": true
+  },
+  {
+    "id": "qwen3.5-0.8b",
+    "name": "Qwen3.5-0.8B",
+    "task": "task1",
+    "task1_group": "qwen3.5",
+    "parameters_b": 0.8,
+    "provider": "ollama",
+    "model_name": "qwen3.5:0.8b-q8_0",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "enabled": true,
+    "temperature": 0,
+    "max_tokens": 64,
+    "concurrency": 1,
+    "extra_body": {
+      "reasoning_effort": "none"
+    }
+  },
+  {
+    "id": "qwen3.5-2b",
+    "name": "Qwen3.5-2B",
+    "task": "task1",
+    "task1_group": "qwen3.5",
+    "parameters_b": 2,
+    "provider": "ollama",
+    "model_name": "qwen3.5:2b-q4_K_M",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "enabled": true,
+    "temperature": 0,
+    "max_tokens": 64,
+    "concurrency": 1,
+    "extra_body": {
+      "reasoning_effort": "none"
+    }
+  },
+  {
+    "id": "qwen3.5-4b",
+    "name": "Qwen3.5-4B",
+    "task": "task1",
+    "task1_group": "qwen3.5",
+    "parameters_b": 4,
+    "provider": "ollama",
+    "model_name": "qwen3.5:4b-q4_K_M",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "enabled": true,
+    "temperature": 0,
+    "max_tokens": 64,
+    "concurrency": 1,
+    "extra_body": {
+      "reasoning_effort": "none"
+    }
+  },
+  {
+    "id": "qwen3.5-9b",
+    "name": "Qwen3.5-9B",
+    "task": "task1",
+    "task1_group": "qwen3.5",
+    "parameters_b": 9,
+    "provider": "ollama",
+    "model_name": "qwen3.5:9b-q4_K_M",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "enabled": true,
+    "temperature": 0,
+    "max_tokens": 64,
+    "concurrency": 1,
+    "extra_body": {
+      "reasoning_effort": "none"
+    }
+  },
+  {
+    "id": "minicpm4-8b",
+    "name": "MiniCPM4-8B",
+    "task": "task1",
+    "task1_group": "open_local",
+    "parameters_b": 8,
+    "provider": "ollama",
+    "model_name": "hf.co/openbmb/MiniCPM4-8B-GGUF:Q4_K_M",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "enabled": true,
+    "temperature": 0,
+    "max_tokens": 64,
+    "concurrency": 1,
+    "thinking_default": "disabled"
+  },
+  {
+    "id": "granite3.3-8b",
+    "name": "Granite 3.3 8B",
+    "task": "task1",
+    "task1_group": "open_local",
+    "parameters_b": 8,
+    "provider": "ollama",
+    "model_name": "granite3.3:8b",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "enabled": true,
+    "temperature": 0,
+    "max_tokens": 256,
+    "concurrency": 1,
+    "thinking_default": "disabled"
+  }
+]
