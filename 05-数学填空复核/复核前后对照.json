@@ -1,0 +1,828 @@
+{
+  "categories": {
+    "争议待统一": 56,
+    "数学书写差异": 104,
+    "数学等价表示": 16,
+    "答案附注或多解": 16,
+    "保留错答": 52,
+    "截断无答案": 1
+  },
+  "changes": 138,
+  "format_recovered": 3,
+  "r1": {
+    "before": {
+      "expected": 521,
+      "attempted": 521,
+      "valid": 517,
+      "correct": 276,
+      "incorrect": 241,
+      "anomalies": 4,
+      "accuracy": 0.5338491295938105,
+      "accuracy_over_total": 0.5297504798464492,
+      "coverage": 0.9923224568138196,
+      "anomaly_rate": 0.007677543186180422
+    },
+    "after": {
+      "expected": 521,
+      "attempted": 521,
+      "valid": 520,
+      "correct": 412,
+      "incorrect": 108,
+      "anomalies": 1,
+      "accuracy": 0.7923076923076923,
+      "accuracy_over_total": 0.7907869481765835,
+      "coverage": 0.9980806142034548,
+      "anomaly_rate": 0.0019193857965451055
+    },
+    "original": {
+      "accuracy": 0.9431747697886349,
+      "accuracy_over_total": 0.9413333333333334,
+      "anomalies": 41,
+      "anomaly_by_reason": {
+        "invalid_format": 35,
+        "missing_prediction": 6
+      },
+      "anomaly_rate": 0.0019523809523809524,
+      "attempted": 21000,
+      "by_stage": {
+        "初中": {
+          "accuracy": 0.9608318448583822,
+          "accuracy_over_total": 0.9605867346938776,
+          "anomalies": 2,
+          "anomaly_rate": 0.00025510204081632655,
+          "attempted": 7840,
+          "correct": 7531,
+          "coverage": 0.9997448979591836,
+          "expected": 7840,
+          "incorrect": 307,
+          "valid": 7838
+        },
+        "高中": {
+          "accuracy": 0.9326270863501257,
+          "accuracy_over_total": 0.9298632218844984,
+          "anomalies": 39,
+          "anomaly_rate": 0.0029635258358662615,
+          "attempted": 13160,
+          "correct": 12237,
+          "coverage": 0.9970364741641338,
+          "expected": 13160,
+          "incorrect": 884,
+          "valid": 13121
+        }
+      },
+      "by_subject": {
+        "化学": {
+          "accuracy": 0.9551138185315806,
+          "accuracy_over_total": 0.9551138185315806,
+          "anomalies": 0,
+          "anomaly_rate": 0.0,
+          "attempted": 3119,
+          "correct": 2979,
+          "coverage": 1.0,
+          "expected": 3119,
+          "incorrect": 140,
+          "valid": 3119
+        },
+        "历史": {
+          "accuracy": 0.9784969591659427,
+          "accuracy_over_total": 0.9732123568805358,
+          "anomalies": 25,
+          "anomaly_rate": 0.005400734499891985,
+          "attempted": 4629,
+          "correct": 4505,
+          "coverage": 0.994599265500108,
+          "expected": 4629,
+          "incorrect": 99,
+          "valid": 4604
+        },
+        "地理": {
+          "accuracy": 1.0,
+          "accuracy_over_total": 1.0,
+          "anomalies": 0,
+          "anomaly_rate": 0.0,
+          "attempted": 429,
+          "correct": 429,
+          "coverage": 1.0,
+          "expected": 429,
+          "incorrect": 0,
+          "valid": 429
+        },
+        "数学": {
+          "accuracy": 0.8871067242442936,
+          "accuracy_over_total": 0.8857406837080382,
+          "anomalies": 10,
+          "anomaly_rate": 0.001539882968894364,
+          "attempted": 6494,
+          "correct": 5752,
+          "coverage": 0.9984601170311056,
+          "expected": 6494,
+          "incorrect": 732,
+          "valid": 6484
+        },
+        "物理": {
+          "accuracy": 0.9823859087269816,
+          "accuracy_over_total": 0.9823859087269816,
+          "anomalies": 0,
+          "anomaly_rate": 0.0,
+          "attempted": 1249,
+          "correct": 1227,
+          "coverage": 1.0,
+          "expected": 1249,
+          "incorrect": 22,
+          "valid": 1249
+        },
+        "生物": {
+          "accuracy": 0.9764500654164849,
+          "accuracy_over_total": 0.9751742160278746,
+          "anomalies": 3,
+          "anomaly_rate": 0.0013066202090592336,
+          "attempted": 2296,
+          "correct": 2239,
+          "coverage": 0.9986933797909407,
+          "expected": 2296,
+          "incorrect": 54,
+          "valid": 2293
+        },
+        "英语": {
+          "accuracy": 0.9226393629124005,
+          "accuracy_over_total": 0.9221148379761228,
+          "anomalies": 1,
+          "anomaly_rate": 0.0005685048322910744,
+          "attempted": 1759,
+          "correct": 1622,
+          "coverage": 0.9994314951677089,
+          "expected": 1759,
+          "incorrect": 136,
+          "valid": 1758
+        },
+        "道德与法治": {
+          "accuracy": 0.9921798631476051,
+          "accuracy_over_total": 0.9902439024390244,
+          "anomalies": 2,
+          "anomaly_rate": 0.001951219512195122,
+          "attempted": 1025,
+          "correct": 1015,
+          "coverage": 0.9980487804878049,
+          "expected": 1025,
+          "incorrect": 8,
+          "valid": 1023
+        }
+      },
+      "by_type": {
+        "fill_blank": {
+          "accuracy": 0.53125,
+          "accuracy_over_total": 0.5264116575591985,
+          "anomalies": 5,
+          "anomaly_rate": 0.009107468123861567,
+          "attempted": 549,
+          "correct": 289,
+          "coverage": 0.9908925318761385,
+          "expected": 549,
+          "incorrect": 255,
+          "valid": 544
+        },
+        "multiple_choice": {
+          "accuracy": 0.8021201413427562,
+          "accuracy_over_total": 0.7854671280276817,
+          "anomalies": 6,
+          "anomaly_rate": 0.020761245674740483,
+          "attempted": 289,
+          "correct": 227,
+          "coverage": 0.9792387543252595,
+          "expected": 289,
+          "incorrect": 56,
+          "valid": 283
+        },
+        "single_choice": {
+          "accuracy": 0.9562884959268826,
+          "accuracy_over_total": 0.9548655887312767,
+          "anomalies": 30,
+          "anomaly_rate": 0.0014879476242436267,
+          "attempted": 20162,
+          "correct": 19252,
+          "coverage": 0.9985120523757564,
+          "expected": 20162,
+          "incorrect": 880,
+          "valid": 20132
+        }
+      },
+      "correct": 19768,
+      "coverage": 0.9980476190476191,
+      "expected": 21000,
+      "finish_reasons": {
+        "MAX_TOKENS": 6,
+        "STOP": 20994
+      },
+      "incorrect": 1191,
+      "macro_by_type": 0.7632195457565464,
+      "usage": {
+        "cached": 0,
+        "input": 4229990,
+        "missing_usage": 0,
+        "output": 50695,
+        "thinking": 226737,
+        "total": 4507422
+      },
+      "valid": 20959
+    },
+    "reviewed": {
+      "expected": 21000,
+      "attempted": 21000,
+      "valid": 20962,
+      "correct": 19904,
+      "incorrect": 1058,
+      "anomalies": 38,
+      "accuracy": 0.9495277168209141,
+      "accuracy_over_total": 0.9478095238095238,
+      "coverage": 0.9981904761904762,
+      "anomaly_rate": 0.0018095238095238095,
+      "by_type": {
+        "single_choice": {
+          "expected": 20162,
+          "attempted": 20162,
+          "valid": 20132,
+          "correct": 19252,
+          "incorrect": 880,
+          "anomalies": 30,
+          "accuracy": 0.9562884959268826,
+          "accuracy_over_total": 0.9548655887312767,
+          "coverage": 0.9985120523757564,
+          "anomaly_rate": 0.0014879476242436267
+        },
+        "multiple_choice": {
+          "expected": 289,
+          "attempted": 289,
+          "valid": 283,
+          "correct": 227,
+          "incorrect": 56,
+          "anomalies": 6,
+          "accuracy": 0.8021201413427562,
+          "accuracy_over_total": 0.7854671280276817,
+          "coverage": 0.9792387543252595,
+          "anomaly_rate": 0.020761245674740483
+        },
+        "fill_blank": {
+          "expected": 549,
+          "attempted": 549,
+          "valid": 547,
+          "correct": 425,
+          "incorrect": 122,
+          "anomalies": 2,
+          "accuracy": 0.7769652650822669,
+          "accuracy_over_total": 0.7741347905282332,
+          "coverage": 0.9963570127504554,
+          "anomaly_rate": 0.0036429872495446266
+        }
+      },
+      "by_subject": {
+        "历史": {
+          "expected": 4629,
+          "attempted": 4629,
+          "valid": 4604,
+          "correct": 4505,
+          "incorrect": 99,
+          "anomalies": 25,
+          "accuracy": 0.9784969591659427,
+          "accuracy_over_total": 0.9732123568805358,
+          "coverage": 0.994599265500108,
+          "anomaly_rate": 0.005400734499891985
+        },
+        "数学": {
+          "expected": 6494,
+          "attempted": 6494,
+          "valid": 6487,
+          "correct": 5888,
+          "incorrect": 599,
+          "anomalies": 7,
+          "accuracy": 0.9076614767997534,
+          "accuracy_over_total": 0.9066830920850015,
+          "coverage": 0.9989220819217739,
+          "anomaly_rate": 0.0010779180782260547
+        },
+        "化学": {
+          "expected": 3119,
+          "attempted": 3119,
+          "valid": 3119,
+          "correct": 2979,
+          "incorrect": 140,
+          "anomalies": 0,
+          "accuracy": 0.9551138185315806,
+          "accuracy_over_total": 0.9551138185315806,
+          "coverage": 1.0,
+          "anomaly_rate": 0.0
+        },
+        "英语": {
+          "expected": 1759,
+          "attempted": 1759,
+          "valid": 1758,
+          "correct": 1622,
+          "incorrect": 136,
+          "anomalies": 1,
+          "accuracy": 0.9226393629124005,
+          "accuracy_over_total": 0.9221148379761228,
+          "coverage": 0.9994314951677089,
+          "anomaly_rate": 0.0005685048322910744
+        },
+        "生物": {
+          "expected": 2296,
+          "attempted": 2296,
+          "valid": 2293,
+          "correct": 2239,
+          "incorrect": 54,
+          "anomalies": 3,
+          "accuracy": 0.9764500654164849,
+          "accuracy_over_total": 0.9751742160278746,
+          "coverage": 0.9986933797909407,
+          "anomaly_rate": 0.0013066202090592336
+        },
+        "物理": {
+          "expected": 1249,
+          "attempted": 1249,
+          "valid": 1249,
+          "correct": 1227,
+          "incorrect": 22,
+          "anomalies": 0,
+          "accuracy": 0.9823859087269816,
+          "accuracy_over_total": 0.9823859087269816,
+          "coverage": 1.0,
+          "anomaly_rate": 0.0
+        },
+        "地理": {
+          "expected": 429,
+          "attempted": 429,
+          "valid": 429,
+          "correct": 429,
+          "incorrect": 0,
+          "anomalies": 0,
+          "accuracy": 1.0,
+          "accuracy_over_total": 1.0,
+          "coverage": 1.0,
+          "anomaly_rate": 0.0
+        },
+        "道德与法治": {
+          "expected": 1025,
+          "attempted": 1025,
+          "valid": 1023,
+          "correct": 1015,
+          "incorrect": 8,
+          "anomalies": 2,
+          "accuracy": 0.9921798631476051,
+          "accuracy_over_total": 0.9902439024390244,
+          "coverage": 0.9980487804878049,
+          "anomaly_rate": 0.001951219512195122
+        }
+      },
+      "by_stage": {
+        "初中": {
+          "expected": 7840,
+          "attempted": 7840,
+          "valid": 7838,
+          "correct": 7621,
+          "incorrect": 217,
+          "anomalies": 2,
+          "accuracy": 0.9723143659096708,
+          "accuracy_over_total": 0.9720663265306122,
+          "coverage": 0.9997448979591836,
+          "anomaly_rate": 0.00025510204081632655
+        },
+        "高中": {
+          "expected": 13160,
+          "attempted": 13160,
+          "valid": 13124,
+          "correct": 12283,
+          "incorrect": 841,
+          "anomalies": 36,
+          "accuracy": 0.9359189271563547,
+          "accuracy_over_total": 0.9333586626139818,
+          "coverage": 0.9972644376899696,
+          "anomaly_rate": 0.002735562310030395
+        }
+      },
+      "macro_by_type": 0.845124634117302,
+      "anomaly_by_reason": {
+        "invalid_format": 32,
+        "missing_prediction": 6
+      },
+      "finish_reasons": {
+        "STOP": 20994,
+        "MAX_TOKENS": 6
+      },
+      "usage": {
+        "input": 4229990,
+        "output": 50695,
+        "thinking": 226737,
+        "cached": 0,
+        "total": 4507422,
+        "missing_usage": 0
+      }
+    }
+  },
+  "test": {
+    "before": {
+      "expected": 238,
+      "attempted": 238,
+      "valid": 237,
+      "correct": 111,
+      "incorrect": 126,
+      "anomalies": 1,
+      "accuracy": 0.46835443037974683,
+      "accuracy_over_total": 0.46638655462184875,
+      "coverage": 0.9957983193277311,
+      "anomaly_rate": 0.004201680672268907
+    },
+    "after": {
+      "expected": 238,
+      "attempted": 238,
+      "valid": 238,
+      "correct": 182,
+      "incorrect": 56,
+      "anomalies": 0,
+      "accuracy": 0.7647058823529411,
+      "accuracy_over_total": 0.7647058823529411,
+      "coverage": 1.0,
+      "anomaly_rate": 0.0
+    },
+    "original": {
+      "accuracy": 0.9418010618050686,
+      "accuracy_over_total": 0.9402,
+      "anomalies": 17,
+      "anomaly_by_reason": {
+        "invalid_format": 14,
+        "missing_prediction": 3
+      },
+      "anomaly_rate": 0.0017,
+      "attempted": 10000,
+      "by_stage": {
+        "初中": {
+          "accuracy": 0.9625066952329941,
+          "accuracy_over_total": 0.9625066952329941,
+          "anomalies": 0,
+          "anomaly_rate": 0.0,
+          "attempted": 3734,
+          "correct": 3594,
+          "coverage": 1.0,
+          "expected": 3734,
+          "incorrect": 140,
+          "valid": 3734
+        },
+        "高中": {
+          "accuracy": 0.9294287085933749,
+          "accuracy_over_total": 0.9269071177784871,
+          "anomalies": 17,
+          "anomaly_rate": 0.002713054580274497,
+          "attempted": 6266,
+          "correct": 5808,
+          "coverage": 0.9972869454197255,
+          "expected": 6266,
+          "incorrect": 441,
+          "valid": 6249
+        }
+      },
+      "by_subject": {
+        "化学": {
+          "accuracy": 0.9535666218034994,
+          "accuracy_over_total": 0.9535666218034994,
+          "anomalies": 0,
+          "anomaly_rate": 0.0,
+          "attempted": 1486,
+          "correct": 1417,
+          "coverage": 1.0,
+          "expected": 1486,
+          "incorrect": 69,
+          "valid": 1486
+        },
+        "历史": {
+          "accuracy": 0.9749087591240876,
+          "accuracy_over_total": 0.9696007259528131,
+          "anomalies": 12,
+          "anomaly_rate": 0.0054446460980036296,
+          "attempted": 2204,
+          "correct": 2137,
+          "coverage": 0.9945553539019963,
+          "expected": 2204,
+          "incorrect": 55,
+          "valid": 2192
+        },
+        "地理": {
+          "accuracy": 1.0,
+          "accuracy_over_total": 1.0,
+          "anomalies": 0,
+          "anomaly_rate": 0.0,
+          "attempted": 205,
+          "correct": 205,
+          "coverage": 1.0,
+          "expected": 205,
+          "incorrect": 0,
+          "valid": 205
+        },
+        "数学": {
+          "accuracy": 0.8886010362694301,
+          "accuracy_over_total": 0.88745148771022,
+          "anomalies": 4,
+          "anomaly_rate": 0.00129366106080207,
+          "attempted": 3092,
+          "correct": 2744,
+          "coverage": 0.9987063389391979,
+          "expected": 3092,
+          "incorrect": 344,
+          "valid": 3088
+        },
+        "物理": {
+          "accuracy": 0.984873949579832,
+          "accuracy_over_total": 0.984873949579832,
+          "anomalies": 0,
+          "anomaly_rate": 0.0,
+          "attempted": 595,
+          "correct": 586,
+          "coverage": 1.0,
+          "expected": 595,
+          "incorrect": 9,
+          "valid": 595
+        },
+        "生物": {
+          "accuracy": 0.9762122598353157,
+          "accuracy_over_total": 0.9762122598353157,
+          "anomalies": 0,
+          "anomaly_rate": 0.0,
+          "attempted": 1093,
+          "correct": 1067,
+          "coverage": 1.0,
+          "expected": 1093,
+          "incorrect": 26,
+          "valid": 1093
+        },
+        "英语": {
+          "accuracy": 0.9114832535885168,
+          "accuracy_over_total": 0.910394265232975,
+          "anomalies": 1,
+          "anomaly_rate": 0.0011947431302270011,
+          "attempted": 837,
+          "correct": 762,
+          "coverage": 0.998805256869773,
+          "expected": 837,
+          "incorrect": 74,
+          "valid": 836
+        },
+        "道德与法治": {
+          "accuracy": 0.9918032786885246,
+          "accuracy_over_total": 0.9918032786885246,
+          "anomalies": 0,
+          "anomaly_rate": 0.0,
+          "attempted": 488,
+          "correct": 484,
+          "coverage": 1.0,
+          "expected": 488,
+          "incorrect": 4,
+          "valid": 488
+        }
+      },
+      "by_type": {
+        "fill_blank": {
+          "accuracy": 0.4696969696969697,
+          "accuracy_over_total": 0.46616541353383456,
+          "anomalies": 2,
+          "anomaly_rate": 0.007518796992481203,
+          "attempted": 266,
+          "correct": 124,
+          "coverage": 0.9924812030075187,
+          "expected": 266,
+          "incorrect": 140,
+          "valid": 264
+        },
+        "multiple_choice": {
+          "accuracy": 0.7847222222222222,
+          "accuracy_over_total": 0.7687074829931972,
+          "anomalies": 3,
+          "anomaly_rate": 0.02040816326530612,
+          "attempted": 147,
+          "correct": 113,
+          "coverage": 0.9795918367346939,
+          "expected": 147,
+          "incorrect": 31,
+          "valid": 144
+        },
+        "single_choice": {
+          "accuracy": 0.9571801566579634,
+          "accuracy_over_total": 0.955982059038281,
+          "anomalies": 12,
+          "anomaly_rate": 0.001251695003650777,
+          "attempted": 9587,
+          "correct": 9165,
+          "coverage": 0.9987483049963493,
+          "expected": 9587,
+          "incorrect": 410,
+          "valid": 9575
+        }
+      },
+      "correct": 9402,
+      "coverage": 0.9983,
+      "expected": 10000,
+      "finish_reasons": {
+        "MAX_TOKENS": 3,
+        "STOP": 9997
+      },
+      "incorrect": 581,
+      "macro_by_type": 0.7371997828590517,
+      "usage": {
+        "cached": 0,
+        "input": 2017639,
+        "missing_usage": 0,
+        "output": 24326,
+        "thinking": 116005,
+        "total": 2157970
+      },
+      "valid": 9983
+    },
+    "reviewed": {
+      "expected": 10000,
+      "attempted": 10000,
+      "valid": 9984,
+      "correct": 9473,
+      "incorrect": 511,
+      "anomalies": 16,
+      "accuracy": 0.9488181089743589,
+      "accuracy_over_total": 0.9473,
+      "coverage": 0.9984,
+      "anomaly_rate": 0.0016,
+      "by_type": {
+        "single_choice": {
+          "expected": 9587,
+          "attempted": 9587,
+          "valid": 9575,
+          "correct": 9165,
+          "incorrect": 410,
+          "anomalies": 12,
+          "accuracy": 0.9571801566579634,
+          "accuracy_over_total": 0.955982059038281,
+          "coverage": 0.9987483049963493,
+          "anomaly_rate": 0.001251695003650777
+        },
+        "multiple_choice": {
+          "expected": 147,
+          "attempted": 147,
+          "valid": 144,
+          "correct": 113,
+          "incorrect": 31,
+          "anomalies": 3,
+          "accuracy": 0.7847222222222222,
+          "accuracy_over_total": 0.7687074829931972,
+          "coverage": 0.9795918367346939,
+          "anomaly_rate": 0.02040816326530612
+        },
+        "fill_blank": {
+          "expected": 266,
+          "attempted": 266,
+          "valid": 265,
+          "correct": 195,
+          "incorrect": 70,
+          "anomalies": 1,
+          "accuracy": 0.7358490566037735,
+          "accuracy_over_total": 0.7330827067669173,
+          "coverage": 0.9962406015037594,
+          "anomaly_rate": 0.0037593984962406013
+        }
+      },
+      "by_subject": {
+        "化学": {
+          "expected": 1486,
+          "attempted": 1486,
+          "valid": 1486,
+          "correct": 1417,
+          "incorrect": 69,
+          "anomalies": 0,
+          "accuracy": 0.9535666218034994,
+          "accuracy_over_total": 0.9535666218034994,
+          "coverage": 1.0,
+          "anomaly_rate": 0.0
+        },
+        "数学": {
+          "expected": 3092,
+          "attempted": 3092,
+          "valid": 3089,
+          "correct": 2815,
+          "incorrect": 274,
+          "anomalies": 3,
+          "accuracy": 0.9112981547426352,
+          "accuracy_over_total": 0.9104139715394567,
+          "coverage": 0.9990297542043984,
+          "anomaly_rate": 0.0009702457956015524
+        },
+        "历史": {
+          "expected": 2204,
+          "attempted": 2204,
+          "valid": 2192,
+          "correct": 2137,
+          "incorrect": 55,
+          "anomalies": 12,
+          "accuracy": 0.9749087591240876,
+          "accuracy_over_total": 0.9696007259528131,
+          "coverage": 0.9945553539019963,
+          "anomaly_rate": 0.0054446460980036296
+        },
+        "物理": {
+          "expected": 595,
+          "attempted": 595,
+          "valid": 595,
+          "correct": 586,
+          "incorrect": 9,
+          "anomalies": 0,
+          "accuracy": 0.984873949579832,
+          "accuracy_over_total": 0.984873949579832,
+          "coverage": 1.0,
+          "anomaly_rate": 0.0
+        },
+        "地理": {
+          "expected": 205,
+          "attempted": 205,
+          "valid": 205,
+          "correct": 205,
+          "incorrect": 0,
+          "anomalies": 0,
+          "accuracy": 1.0,
+          "accuracy_over_total": 1.0,
+          "coverage": 1.0,
+          "anomaly_rate": 0.0
+        },
+        "生物": {
+          "expected": 1093,
+          "attempted": 1093,
+          "valid": 1093,
+          "correct": 1067,
+          "incorrect": 26,
+          "anomalies": 0,
+          "accuracy": 0.9762122598353157,
+          "accuracy_over_total": 0.9762122598353157,
+          "coverage": 1.0,
+          "anomaly_rate": 0.0
+        },
+        "英语": {
+          "expected": 837,
+          "attempted": 837,
+          "valid": 836,
+          "correct": 762,
+          "incorrect": 74,
+          "anomalies": 1,
+          "accuracy": 0.9114832535885168,
+          "accuracy_over_total": 0.910394265232975,
+          "coverage": 0.998805256869773,
+          "anomaly_rate": 0.0011947431302270011
+        },
+        "道德与法治": {
+          "expected": 488,
+          "attempted": 488,
+          "valid": 488,
+          "correct": 484,
+          "incorrect": 4,
+          "anomalies": 0,
+          "accuracy": 0.9918032786885246,
+          "accuracy_over_total": 0.9918032786885246,
+          "coverage": 1.0,
+          "anomaly_rate": 0.0
+        }
+      },
+      "by_stage": {
+        "高中": {
+          "expected": 6266,
+          "attempted": 6266,
+          "valid": 6250,
+          "correct": 5834,
+          "incorrect": 416,
+          "anomalies": 16,
+          "accuracy": 0.93344,
+          "accuracy_over_total": 0.9310564953718481,
+          "coverage": 0.997446536865624,
+          "anomaly_rate": 0.0025534631343759975
+        },
+        "初中": {
+          "expected": 3734,
+          "attempted": 3734,
+          "valid": 3734,
+          "correct": 3639,
+          "incorrect": 95,
+          "anomalies": 0,
+          "accuracy": 0.9745581146223888,
+          "accuracy_over_total": 0.9745581146223888,
+          "coverage": 1.0,
+          "anomaly_rate": 0.0
+        }
+      },
+      "macro_by_type": 0.8259171451613198,
+      "anomaly_by_reason": {
+        "invalid_format": 13,
+        "missing_prediction": 3
+      },
+      "finish_reasons": {
+        "STOP": 9997,
+        "MAX_TOKENS": 3
+      },
+      "usage": {
+        "input": 2017639,
+        "output": 24326,
+        "thinking": 116005,
+        "cached": 0,
+        "total": 2157970,
+        "missing_usage": 0
+      }
+    }
+  }
+}

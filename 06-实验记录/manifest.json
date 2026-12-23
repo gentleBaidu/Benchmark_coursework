@@ -1,0 +1,20 @@
+{
+  "model": "gemini-helium",
+  "thinking_level": "minimal",
+  "max_output_tokens": 1024,
+  "seed_for_order": 42,
+  "prompt": "group-mixed-v1",
+  "paper_sha256": "68e755fbb311527d49600c73288b56576875da72d3df80a330c39b58325fde63",
+  "sample_id": "8fe285265c5b261bf23b2ef3bb2704da985b4b8fab2fc1a13c94d401408b6e13",
+  "shift_id": "7a87b3f98d446bb76867483744321bddb7f138a2943f79b3bcdc897ccf407c3f",
+  "rounds": [
+    21000,
+    3000,
+    3000,
+    3000
+  ],
+  "files": {
+    "questions.json": "0f98ecfed73d8a123a1d907212d4414521d6f8ab9813e01786ee56c08ba854de",
+    "requests.jsonl": "0bf47d529e53db50d0f77a32f551afe2dfd9b8ae40cb5ce6f3a187fa5a3fed84"
+  }
+}
